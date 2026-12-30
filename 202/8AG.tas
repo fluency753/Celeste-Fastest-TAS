@@ -86,10 +86,10 @@ console load 9 1512 -136
   40
 
 #lvl_a-03
-Read,../8A_8AG,lvl_a-03,lvl_d-01
+Read,refs/8A_8AG,lvl_a-03,lvl_d-01
 
 #lvl_d-01
-Read,../8S_8AG,lvl_d-01,lvl_d-11
+Read,refs/8S_8AG,lvl_d-01,lvl_d-11
 
 #lvl_d-11
   12,R

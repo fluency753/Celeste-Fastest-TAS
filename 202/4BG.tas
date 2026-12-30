@@ -25,7 +25,7 @@ console hard 4
 #   8,R,J
 #  14,R,U,Z
 
-Read,../4B_4BG,4BG1,c-01 Spinner Cycle
+Read,refs/4B_4BG,4BG1,c-01 Spinner Cycle
 
 #lvl_c-00 (1)
 
@@ -33,7 +33,7 @@ Read,../4B_4BG,4BG1,c-01 Spinner Cycle
    0
 #------------------
 
-Read,../4B_4BG,------------------,4BG2
+Read,refs/4B_4BG,------------------,4BG2
 
 #lvl_end (1)
    1,S

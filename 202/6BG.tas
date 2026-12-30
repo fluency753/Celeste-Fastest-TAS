@@ -92,7 +92,7 @@ console hard 6
   40
 
 #lvl_a-01
-Read,../6B_6BG,lvl_a-01,6BG
+Read,refs/6B_6BG,lvl_a-01,6BG
 
 #lvl_d-05 (1)
    1,S
