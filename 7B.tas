@@ -113,8 +113,9 @@ console hard 7
   40,R,J
   33,R,X
   25,R,Z
-  10,R,J
-   5,R,K,Z,G
+   8,R,J
+   5,R,Z
+   1,R,J
    7,R
   40
 
@@ -1917,4 +1918,4 @@ EndRepeat
   10,R
   15,L
    5,R
-FileTime: 4:39.514(16442)
+FileTime: 4:39.497(16441)
