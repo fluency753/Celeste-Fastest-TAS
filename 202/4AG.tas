@@ -100,27 +100,20 @@ Read,../4A,lvl_b-02,4SHCG3
    8,J,G
   11,K,G
    7
-   6,R,Z
+   4,L,Z
    1,L,J
    6
-   5,R,D,J
+   3,R,J
   40
 
 #lvl_c-01
-   6,R,D,J
-   1,R,K,G
+   3,R,J
+   3,R,K,G
   12,R,J,G
-   5,R,K,G
-   1,K
-   1,J
-   1,R,K,G
-   3,L,K
-   1,J
-   7,L,J
-   1,J
-  15,L,J
-   5,L
-   3
+  10,K,G
+   2,J
+  25,L,K
+   9,L
    4,X
   25,R,D,X
    3,R,D,J
@@ -263,4 +256,4 @@ Read,../4A,4AG,lvl_c-08
 
 #lvl_d-00
 Read,../4A,lvl_d-00
-ChapterTime: 2:03.318(7254)
+ChapterTime: 2:03.267(7251)
