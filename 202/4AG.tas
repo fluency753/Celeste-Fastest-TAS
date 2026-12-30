@@ -93,13 +93,13 @@ Read,../4A,lvl_b-02,4SHCG3
 
 #lvl_c-00 (0)
    1
-  10,L
-  15,J
+   9,L
+  17,J
   15,U,X
-  23,K
-   6,J,G
+  18,L,K
+   8,J,G
   11,K,G
-   8
+   7
    6,R,Z
    1,L,J
    6
@@ -263,4 +263,4 @@ Read,../4A,4AG,lvl_c-08
 
 #lvl_d-00
 Read,../4A,lvl_d-00
-ChapterTime: 2:03.369(7257)
+ChapterTime: 2:03.318(7254)
