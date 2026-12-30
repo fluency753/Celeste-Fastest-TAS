@@ -70,33 +70,30 @@ Read,9S,lvl_a-04,lvl_b-06
    1,R,J
   15,D,X
    2,R
-  10,R,D,C
+   9,R,D,C
+   3,R,J
    9,J
-   1,R,J
-   1,J
-   2,R
    1
-   2,R
+   4,R
   15,R,D,C
    1
   13,R,D,X
    4,R
   15,R,D,X
-   1,R,D
+   1,D
   15,L,D,X
-   5,L
-   1
+   4,L
+   2,L,D
   15,L,D,X
-  10,R,D
-  11,R
-   3,R,D
-   2,R
+   5,D
+  24,R
   16,R,V
-  61,R
-  22,R,U,X
-  28,R,C
+  55,R
+  20,R,X
+   1,R
+  23,R,C
   56,U,X
-   2,R
+   8,R
   10,R,Z
    1,R,J
    4,R
@@ -427,7 +424,7 @@ EndStunPause
    1,S
    1,D,J
   18
-ChapterTime: 1:44.465(6145)
+ChapterTime: 1:44.414(6142)
 
 #end-cinematic
 Add 2

@@ -37,7 +37,7 @@ Every file has been verified in the real game.
 | [`8A.tas`](8A.tas) | 2:20.199 (8247) |
 | [`8B.tas`](8B.tas) | 2:01.397 (7141) |
 | [`8C.tas`](8C.tas) | 0:21.658 (1274) |
-| [`9.tas`](9.tas) | 1:44.465 (6145) |
+| [`9.tas`](9.tas) | 1:44.414 (6142) |
 
 [Atelier](https://celestetas-atelier.vercel.app/) shows which rooms each optimization changes and how it saves time, and compares two routes frame by frame.
 
