@@ -50,15 +50,15 @@ Times are from the in-game verification on 2026-12-30. Chapters that got faster 
 | [`0 - Any%.tas`](0%20-%20Any%25.tas) | Any% | 21:18.349 (75197) |
 | [`0 - True Ending.tas`](0%20-%20True%20Ending.tas) | True Ending | 25:40.965 (90645) |
 | [`0 - All A Sides.tas`](0%20-%20All%20A%20Sides.tas) | All A Sides | 25:16.179 (89187) |
-| [`0 - All B Sides.tas`](0%20-%20All%20B%20Sides.tas) | All B Sides | 17:35.836 (62108) |
+| [`0 - All B Sides.tas`](0%20-%20All%20B%20Sides.tas) | All B Sides | 17:35.802 (62106) |
 | [`0 - All C Sides.tas`](0%20-%20All%20C%20Sides.tas) | All C Sides | 3:02.087 (10711) |
-| [`0 - All Cassettes.tas`](0%20-%20All%20Cassettes.tas) | All Cassettes | 25:16.604 (89212) |
-| [`0 - All Hearts.tas`](0%20-%20All%20Hearts.tas) | All Hearts | 38:04.035 (134355) |
+| [`0 - All Cassettes.tas`](0%20-%20All%20Cassettes.tas) | All Cassettes | 25:16.553 (89209) |
+| [`0 - All Hearts.tas`](0%20-%20All%20Hearts.tas) | All Hearts | 38:03.984 (134352) |
 | [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.335 (125255) |
-| [`0 - All Chapters.tas`](0%20-%20All%20Chapters.tas) | All Chapters | 51:14.841 (180873) |
-| [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.382 (241846) |
-| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:23.264 (400192) |
-| [`0 - Bny%.tas`](0%20-%20Bny%25.tas) | Bny% | 24:55.966 (87998) |
+| [`0 - All Chapters.tas`](0%20-%20All%20Chapters.tas) | All Chapters | 51:14.773 (180869) |
+| [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.348 (241844) |
+| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:23.230 (400190) |
+| [`0 - Bny%.tas`](0%20-%20Bny%25.tas) | Bny% | 24:55.932 (87996) |
 
 ## Collectibles, golden berries and others
 
@@ -66,7 +66,7 @@ Times are from the in-game verification on 2026-12-30. Chapters that got faster 
 
 | File | Category | Time |
 | --- | --- | --- |
-| [`1HC.tas`](1HC.tas) | 1A Heart + Cassette | 1:06.640 (3920) |
+| [`1HC.tas`](1HC.tas) | 1A Heart + Cassette | 1:06.623 (3919) |
 | [`1SH0.tas`](1SH0.tas) | 1A Berries + Heart, visit 1 | 1:49.837 (6461) |
 | [`1SH0G.tas`](202/1SH0G.tas) | 1A Berries + Heart, visit 1, for 202 Berries | 1:48.171 (6363) |
 | [`1SH1.tas`](1SH1.tas) | 1A Berries, visit 2 | 0:06.154 (362) |
