@@ -12,17 +12,17 @@ console load 7
 #Read,../7A,lvl_a-00,lvl_a-03
 #Read,../7S,lvl_a-03,lvl_a-06
 ## collect a-02b berry
-Read,../7S,lvl_a-00,lvl_a-06
+Read,refs/7S_7SHCG,lvl_a-00,lvl_a-06
 ##
 
 #lvl_a-06
-Read,../7HC,lvl_a-06,lvl_b-00
+Read,refs/7HC_7SHCG,lvl_a-06,lvl_b-00
 
 #lvl_b-00
-Read,../7S,lvl_b-00,7SHC1
+Read,refs/7S_7SHCG,lvl_b-00,7SHC1
 
 #lvl_b-02e
-Read,../7SHC,lvl_b-02e (1),lvl_b-02d
+Read,refs/7SHC_7SHCG,lvl_b-02e (1),lvl_b-02d
 
 #lvl_b-02d
    6,L,D
@@ -60,35 +60,35 @@ Read,../7SHC,lvl_b-02e (1),lvl_b-02d
   40
 
 #lvl_b-02c
-Read,../7HC,lvl_b-02c (1),lvl_b-06
+Read,refs/7HC_7SHCG,lvl_b-02c (1),lvl_b-06
 
 #lvl_b-06
 ## collect b-09 berry
 #Read,../7S,lvl_b-06,lvl_c-06 (0)
 ## don't collect b-09 berry
-Read,../7S,lvl_b-06,lvl_b-09
+Read,refs/7S_7SHCG,lvl_b-06,lvl_b-09
 Read,../7A,lvl_b-09,lvl_c-00
-Read,../7S,lvl_c-00,lvl_c-06 (0)
+Read,refs/7S_7SHCG,lvl_c-00,lvl_c-06 (0)
 ##
 
 
 #lvl_c-06
-Read,../7SHC,lvl_c-06,lvl_c-06c
+Read,refs/7SHC_7SHCG,lvl_c-06,lvl_c-06c
 
 #lvl_c-06c
-Read,../7HC,lvl_c-06c,lvl_c-08
+Read,refs/7HC_7SHCG,lvl_c-06c,lvl_c-08
 
 #lvl_c-08
-Read,../7S,lvl_c-08,lvl_d-02
+Read,refs/7S_7SHCG,lvl_c-08,lvl_d-02
 
 #lvl_d-02
-Read,../7SHC,lvl_d-02,lvl_d-07
+Read,refs/7SHC_7SHCG,lvl_d-02,lvl_d-07
 
 #lvl_d-07
-Read,../7S,lvl_d-07,lvl_e-00b
+Read,refs/7S_7SHCG,lvl_d-07,lvl_e-00b
 
 #lvl_e-00b
-Read,../7HC,lvl_e-00b,lvl_e-03
+Read,refs/7HC_7SHCG,lvl_e-00b,lvl_e-03
 
 #lvl_e-03
 Read,../7A,lvl_e-03,lvl_f-00
@@ -108,5 +108,5 @@ Read,../7A,lvl_e-03,lvl_f-00
   40
 
 #lvl_f-01
-Read,../7SHC,lvl_f-01
-FileTime: 9:09.525(32325)
+Read,refs/7SHC_7SHCG,lvl_f-01
+FileTime: 9:09.389(32317)

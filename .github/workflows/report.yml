@@ -1,0 +1,146 @@
+name: TAS 审核回报
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: tas-review-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    if: github.ref == 'refs/heads/main' && github.event.repository.default_branch == 'main' && !github.event.repository.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: 读取状态并回报未通过的提交
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: 'python3 -I -B {0}'
+        run: |
+          import json
+          import os
+          import re
+          import subprocess
+          import time
+
+          def require(ok, message):
+              if not ok:
+                  raise SystemExit(message)
+
+          def api(path, *, data=None, raw=False):
+              # 仅 gh 处理身份验证。动态文本只经标准输入传给 API。
+              method = "GET" if data is None else "POST"
+              args = ["gh", "api", "--method", method, "/repos/" + repo + "/" + path]
+              if raw:
+                  args += ["-H", "Accept: application/vnd.github.raw+json"]
+              if data is not None:
+                  args += ["--input", "-", "--silent"]
+              result = subprocess.run(
+                  args, input=None if data is None else json.dumps(data).encode(),
+                  stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=30,
+              )
+              require(result.returncode == 0, f"GitHub {method} {path} 失败，待下次运行复查")
+              if data is None:
+                  return json.loads(result.stdout)
+
+          def pages(path):
+              sep = "&" if "?" in path else "?"
+              page = 1
+              while True:
+                  items = api(f"{path}{sep}per_page=100&page={page}")
+                  require(type(items) is list, "列表响应格式不符")
+                  yield from items
+                  if len(items) < 100:
+                      return
+                  page += 1
+
+          def is_hex(value, length):
+              return isinstance(value, str) and len(value) == length and re.fullmatch("[0-9a-f]+", value)
+
+          def read_events():
+              ref = api("git/ref/heads/status")
+              commit = ref["object"]["sha"]
+              require(ref["ref"] == "refs/heads/status" and is_hex(commit, 40), "status 指向不明")
+              doc = api("contents/status.json?ref=" + commit, raw=True)
+              require(type(doc) is dict and type(doc.get("version")) is int and doc["version"] == 1
+                      and type(doc.get("events")) is list, "status.json 格式或版本不符")
+              events = {}
+              for i, e in enumerate(doc["events"]):
+                  error = f"status.json 第 {i+1} 条事件无效"
+                  require(type(e) is dict and "number" in e and is_hex(e.get("id"), 64)
+                          and is_hex(e.get("sha"), 40) and isinstance(e.get("reason"), str)
+                          and e["reason"].strip(), error)
+                  n = e["number"]
+                  require((e.get("kind") == "pr" and type(n) is int and 0 < n <= 2147483647)
+                          or (e.get("kind") == "main" and n is None), error)
+                  require(events.setdefault(e["id"], e) == e, "相同事件 ID 对应了不同的内容")
+              return events
+
+          def marker(item):
+              user = item.get("user") or {}
+              if user.get("login") == "github-actions[bot]" and user.get("type") == "Bot":
+                  match = re.match(r"<!-- tas-review-v1:([0-9a-f]{64}) -->(?:\r?\n|$)", item.get("body") or "")
+                  if match:
+                      return match[1]
+
+          def pending(events):
+              # 先读完再发，避免翻页时把自己刚写的算进去。已关闭的 issue 也算。
+              if any(e["kind"] == "main" for e in events.values()):
+                  for issue in pages("issues?state=all&sort=created&direction=asc"):
+                      key = marker(issue)
+                      if key in events and events[key]["kind"] == "main" and "pull_request" not in issue:
+                          del events[key]
+              if any(e["kind"] == "pr" for e in events.values()):
+                  for comment in pages("issues/comments?sort=created&direction=asc"):
+                      key = marker(comment)
+                      if key in events and events[key]["kind"] == "pr":
+                          number = events[key]["number"]
+                          if comment["issue_url"].endswith(f"/issues/{number}"):
+                              del events[key]
+              return events.values()
+
+          def send(e):
+              n = e["number"]
+              if n is not None:
+                  pr = api(f"issues/{n}")
+                  require(pr["number"] == n and "pull_request" in pr, f"#{n} 不是本仓库 PR")
+              # 缩进代码块隔离 Markdown、HTML、链接和围栏。限定单条公开回报长度。
+              reason = e["reason"].replace("\x00", "").replace("@", "＠")
+              if len(reason) > 4000:
+                  reason = reason[:4000] + "\n（后文省略 / Reason truncated）"
+              detail = "\n".join("    " + line for line in reason.splitlines())
+              target = "main 直接提交" if n is None else "PR 提交"
+              body = (f"<!-- tas-review-v1:{e['id']} -->\n"
+                      f"{target} `{e['sha']}` 未通过收录审核。\nThis commit did not pass review.\n\n{detail}")
+              if n is None:
+                  api("issues", data={"title": f"main 直接提交 {e['sha'][:12]} 未通过收录审核 / Direct push to main failed review", "body": body})
+              else:
+                  api(f"issues/{n}/comments", data={"body": body})
+
+          def report():
+              failed = []
+              sent = 0
+              for i, e in enumerate(pending(read_events())):
+                  if i == 20:
+                      break
+                  if i:
+                      time.sleep(1)
+                  try:
+                      send(e)
+                      sent += 1
+                  except (SystemExit, subprocess.TimeoutExpired):
+                      failed.append(e["id"][:12])
+              require(not failed, "下轮复查回报结果 " + ", ".join(failed))
+              print(f"本次新增回报 {sent} 条")
+
+          if __name__ == "__main__":
+              require(os.environ["GITHUB_REF"] == "refs/heads/main", "仅允许从 main 运行")
+              repo = os.environ["GITHUB_REPOSITORY"]
+              report()

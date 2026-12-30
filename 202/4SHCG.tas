@@ -5,7 +5,7 @@ console load 4
   69
 
 #lvl_a-00
-Read,../4SH0,lvl_a-00,4SHCG1
+Read,refs/4SH0_4SHCG,lvl_a-00,4SHCG1
   10,L,D,X
   21,R,J
    7,R
@@ -13,7 +13,7 @@ Read,../4SH0,lvl_a-00,4SHCG1
   40
 
 #lvl_a-08 (0)
-Read,../4SH0,lvl_a-08 (0),4SHC
+Read,refs/4SH0_4SHCG,lvl_a-08 (0),4SHC
 
 #lvl_a-10 (1)
    4,D,X
@@ -39,10 +39,10 @@ Read,../4SH0,lvl_a-08 (0),4SHC
    1,J
    1
    2,R
-Read,../4HC,4SHC,lvl_a-09
+Read,refs/4HC_4SHCG,4SHC,lvl_a-09
 
 #lvl_a-09
-Read,../4SH0,lvl_a-09,lvl_b-00 (0)
+Read,refs/4SH0_4SHCG,lvl_a-09,lvl_b-00 (0)
 
 #lvl_b-00 (0)
   11,R
@@ -125,7 +125,7 @@ Read,../4SH0,lvl_a-09,lvl_b-00 (0)
    1,L,J
    8,L,U,Z
   43
-Read,../4SH0,lvl_b-00 (2),lvl_b-03
+Read,refs/4SH0_4SHCG,lvl_b-00 (2),lvl_b-03
 
 #lvl_b-03
 Read,../4SHC,lvl_b-03,lvl_b-00 (3)
@@ -165,7 +165,7 @@ Read,../4SHC,lvl_b-03,lvl_b-00 (3)
    2,R,J,G
    6,R
   40
-Read,../4SH0,lvl_b-02 (1),4SHCG2
+Read,refs/4SH0_4SHCG,lvl_b-02 (1),4SHCG2
 
 #lvl_b-02 (2)
    7,R,Z
@@ -188,7 +188,7 @@ Read,../4SH0,lvl_b-02 (1),4SHCG2
   40
 
 #lvl_b-secb
-Read,../4SH0,lvl_b-secb,4SHCG3
+Read,refs/4SH0_4SHCG,lvl_b-secb,4SHCG3
 
 #lvl_b-08 (1)
    6,R,J,G
@@ -201,7 +201,7 @@ Read,../4SH0,lvl_b-secb,4SHCG3
 Read,../4A,lvl_c-00,lvl_c-04
 
 #lvl_c-04
-Read,../4SH0,lvl_c-04,4SHCG4
+Read,refs/4SH0_4SHCG,lvl_c-04,4SHCG4
 
 #lvl_c-05 (1)
 Read,../4A,4SHCG4,4SHCG5
@@ -249,7 +249,7 @@ Read,../4A,4SHCG4,4SHCG5
   40
 
 #lvl_c-06 (2)
-Read,../4SH0,lvl_c-06 (1),lvl_c-08
+Read,refs/4SH0_4SHCG,lvl_c-06 (1),lvl_c-08
 
 #lvl_c-08
    4,R
@@ -303,5 +303,5 @@ Read,../4SH0,lvl_c-06 (1),lvl_c-08
    1,L,J,G
   22,L
   10,U,X
-Read,../4SH0,Cliff Face
-FileTime: 3:16.724(11572)
+Read,refs/4SH0_4SHCG,Cliff Face
+FileTime: 3:16.707(11571)
