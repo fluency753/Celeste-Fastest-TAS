@@ -99,7 +99,7 @@ Times are from the in-game verification on 2026-12-30. Chapters that got faster 
 | [`8S.tas`](8S.tas) | 8A All Berries | 2:47.042 (9826) |
 | [`8AC.tas`](8AC.tas) | 8A Cassette Only | 2:29.583 (8799) |
 | [`8SCG.tas`](202/8SCG.tas) | 8A All Berries + Cassette, for 202 Berries | 2:55.372 (10316) |
-| [`9S.tas`](9S.tas) | 9 Moon Berry | 8:52.661 (31333) |
+| [`9S.tas`](9S.tas) | 9 Moon Berry | 8:52.508 (31324) |
 
 ### Golden berries
 
