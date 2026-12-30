@@ -8,7 +8,102 @@ console load 10
    1
 
 #lvl_intro-00-past
-Read,9S,lvl_intro-00-past,Power Source
+Read,9S,lvl_intro-00-past,lvl_a-03
+
+#lvl_a-03
+   6,R
+   3,R,J
+   1,R
+  15,R,D,X
+   4,R
+   1,R,D
+  26,R,U,X
+   1,J,G
+   2,R,J
+   2,J
+   1,R,J
+   1,L,J
+   1,R,J
+   1,R,K,G
+  12,R,K
+   1,J,G
+   4,R,J
+   1,L,J
+   2,R,J
+   1,R,K,G
+   9,R,K
+   3,R
+   1,R,J,G
+   1,R,K,G
+   1,K
+   3,R,K
+   1,K
+  11,R,K
+  18,R,X
+  29,R,C
+  11,R,D
+   6,L,D
+   1,L
+   1,L,D
+   4,L
+   5,L,Z
+   3,R,J
+   3,R
+   1,R,J
+   1,R,K
+   2,R
+   5,R,D,X
+   1,R,J,G
+   9,R
+  40
+
+Read,9S,lvl_a-04,lvl_b-06
+
+#lvl_b-06
+   3,R,D,X
+   1,R,J
+  14,R,D,X
+   3,R,J
+  14,R,D,X
+  10,R,J
+   9,R
+   1,R,J
+  15,D,X
+   2,R
+  10,R,D,C
+   9,J
+   1,R,J
+   1,J
+   2,R
+   1
+   2,R
+  15,R,D,C
+   1
+  13,R,D,X
+   4,R
+  15,R,D,X
+   1,R,D
+  15,L,D,X
+   5,L
+   1
+  15,L,D,X
+  10,R,D
+  11,R
+   3,R,D
+   2,R
+  16,R,V
+  61,R
+  22,R,U,X
+  28,R,C
+  56,U,X
+   2,R
+  10,R,Z
+   1,R,J
+   4,R
+   7,R,U,Z
+  40
+
+Read,9S,lvl_b-07,Power Source
 
 #Power Source
 #lvl_c-00 (0)
@@ -332,7 +427,7 @@ EndStunPause
    1,S
    1,D,J
   18
-ChapterTime: 1:44.516(6148)
+ChapterTime: 1:44.465(6145)
 
 #end-cinematic
 Add 2
