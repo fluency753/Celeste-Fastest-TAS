@@ -626,29 +626,33 @@ SaveAndQuitReenter
   16,R,J
   14,R,Z
    1,R,J
-   9,R,D,X
+   7,R,D,X
   13,R,G
-   3,R,J,G
-   8,R,G
    1,R,J,G
-  23,R,G
+  28,R,D,G
    1,R,J,G
-   2,R,G
+  10,R,G
   40
 
 #lvl_d-01
-  12,R,G
-   6,R,J,G
-   2,G
+   4,R,G
+   3,R,J,G
+   4,R,G
+   5,R,J,G
+   3,J,G
    1
   10,L,D,X
    1,R,J
    6,R
    2,R,J
-   1
+   1,R
   14,R,U,X
-  60,R,J,G
-  14,R,D,G
+  53,R,J,G
+   1,R,G
+   6,R,J,G
+   9,R,D,G
+   1,D,G
+   3,R,D,G
    1
   15,R,D,X
    5,R,J
@@ -866,4 +870,4 @@ SaveAndQuitReenter
 #5BG2
  135,R,D
 ChapterTime: 1:38.804(5812)
-FileTime: 1:42.646(6038)
+FileTime: 1:42.612(6036)
