@@ -104,24 +104,18 @@ console hard 7
   15,U,X
   15,R,C
   14,L,D
-   2,R,D
-  11,R
+  13,R
   15,R,X
    5
    4,R
-  15,R,Z
+  21,R,Z
+   7,L,U,X
+  40,R,J
+  33,R,X
+  25,R,Z
+  10,R,J
+   5,R,K,Z,G
    7,R
-   6,L,U,X
-  43,R,D
-  15,R,X
-  17,R,D
-  15,R,Z
-  15,R
-   2,R,D
-   1,R
-   6,R,Z
-   1,R,J
-   6,R
   40
 
 #lvl_a-03
@@ -131,8 +125,8 @@ console hard 7
   14,R,U,Z
    1,J
    5,L,U,C
-  24,R
-  17,R,Z
+  25,R
+  16,R,Z
    9,U,C
   43,L
   15,L,X
@@ -1923,4 +1917,4 @@ EndRepeat
   10,R
   15,L
    5,R
-FileTime: 4:39.531(16443)
+FileTime: 4:39.514(16442)
