@@ -26,7 +26,7 @@ Every file has been verified in the real game.
 | [`4B.tas`](4B.tas) | 2:00.003 (7059) |
 | [`4C.tas`](4C.tas) | 0:24.905 (1465) |
 | [`5A.tas`](5A.tas) | 3:07.085 (11005) |
-| [`5B.tas`](5B.tas) | 1:42.612 (6036) |
+| [`5B.tas`](5B.tas) | 1:42.595 (6035) |
 | [`5C.tas`](5C.tas) | 0:16.286 (958) |
 | [`6A.tas`](6A.tas) | 4:29.042 (15826) |
 | [`6B.tas`](6B.tas) | 3:12.916 (11348) |
@@ -35,8 +35,8 @@ Every file has been verified in the real game.
 | [`7B.tas`](7B.tas) | 4:39.531 (16443) |
 | [`7C.tas`](7C.tas) | 0:34.119 (2007) |
 | [`8A.tas`](8A.tas) | 2:20.199 (8247) |
-| [`8B.tas`](8B.tas) | 2:01.414 (7142) |
-| [`8C.tas`](8C.tas) | 0:21.709 (1277) |
+| [`8B.tas`](8B.tas) | 2:01.397 (7141) |
+| [`8C.tas`](8C.tas) | 0:21.658 (1274) |
 | [`9.tas`](9.tas) | 1:44.465 (6145) |
 
 [Atelier](https://celestetas-atelier.vercel.app/) shows which rooms each optimization changes and how it saves time, and compares two routes frame by frame.
@@ -67,37 +67,37 @@ Times are from the in-game verification on 2026-12-30. Chapters that got faster 
 | File | Category | Time |
 | --- | --- | --- |
 | [`1HC.tas`](1HC.tas) | 1A Heart + Cassette | 1:06.640 (3920) |
-| [`1SH0.tas`](1SH0.tas) | 1A Berries + Heart, visit 1 | 1:49.854 (6462) |
+| [`1SH0.tas`](1SH0.tas) | 1A Berries + Heart, visit 1 | 1:49.837 (6461) |
 | [`1SH0G.tas`](202/1SH0G.tas) | 1A Berries + Heart, visit 1, for 202 Berries | 1:48.171 (6363) |
 | [`1SH1.tas`](1SH1.tas) | 1A Berries, visit 2 | 0:06.154 (362) |
 | [`1SH2.tas`](1SH2.tas) | 1A Berries, visit 3 | 0:12.971 (763) |
 | [`1SHC.tas`](1SHC.tas) | 1A Full Clear, visit 3 | 0:23.103 (1359) |
-| [`2S.tas`](2S.tas) | 2A All Berries | 2:23.633 (8449) |
+| [`2S.tas`](2S.tas) | 2A All Berries | 2:23.565 (8445) |
 | [`2HC.tas`](2HC.tas) | 2A Heart + Cassette | 1:59.952 (7056) |
-| [`2SHC.tas`](2SHC.tas) | 2A Full Clear | 2:56.766 (10398) |
+| [`2SHC.tas`](2SHC.tas) | 2A Full Clear | 2:56.698 (10394) |
 | [`2SHCG.tas`](202/2SHCG.tas) | 2A Full Clear, for 202 Berries | 2:44.407 (9671) |
-| [`3SH.tas`](3SH.tas) | 3A All Berries + Heart | 4:44.614 (16742) |
+| [`3SH.tas`](3SH.tas) | 3A All Berries + Heart | 4:44.563 (16739) |
 | [`3HC.tas`](3HC.tas) | 3A Heart + Cassette | 3:41.884 (13052) |
-| [`3SHC.tas`](3SHC.tas) | 3A Full Clear | 4:55.715 (17395) |
+| [`3SHC.tas`](3SHC.tas) | 3A Full Clear | 4:55.664 (17392) |
 | [`3SHCG.tas`](202/3SHCG.tas) | 3A Full Clear, for 202 Berries | 4:51.516 (17148) |
-| [`4SH0.tas`](4SH0.tas) | 4A Berries + Heart, visit 1 | 3:24.017 (12001) |
+| [`4SH0.tas`](4SH0.tas) | 4A Berries + Heart, visit 1 | 3:23.881 (11993) |
 | [`4SH1.tas`](4SH1.tas) | 4A Berries, visit 2 | 0:09.180 (540) |
 | [`4HC.tas`](4HC.tas) | 4A Heart + Cassette | 2:13.008 (7824) |
-| [`4SHC.tas`](4SHC.tas) | 4A Full Clear, visit 1 | 3:35.679 (12687) |
-| [`4SHCG.tas`](202/4SHCG.tas) | 4A Full Clear, visit 1, for 202 Berries | 3:16.792 (11576) |
-| [`5S.tas`](5S.tas) | 5A All Berries | 6:24.982 (22646) |
+| [`4SHC.tas`](4SHC.tas) | 4A Full Clear, visit 1 | 3:35.492 (12676) |
+| [`4SHCG.tas`](202/4SHCG.tas) | 4A Full Clear, visit 1, for 202 Berries | 3:16.724 (11572) |
+| [`5S.tas`](5S.tas) | 5A All Berries | 6:24.931 (22643) |
 | [`5AC.tas`](5AC.tas) | 5A Cassette Only | 1:01.795 (3635) |
 | [`5HC.tas`](5HC.tas) | 5A Heart + Cassette | 3:55.739 (13867) |
-| [`5SHC.tas`](5SHC.tas) | 5A Full Clear | 6:54.919 (24407) |
+| [`5SHC.tas`](5SHC.tas) | 5A Full Clear | 6:54.851 (24403) |
 | [`5SHCG.tas`](202/5SHCG.tas) | 5A Full Clear, for 202 Berries | 6:24.914 (22642) |
 | [`6AC.tas`](6AC.tas) | 6A Cassette Only | 0:55.199 (3247) |
 | [`6HC.tas`](6HC.tas) | 6A Heart + Cassette | 5:06.544 (18032) |
-| [`7S.tas`](7S.tas) | 7A All Berries | 8:46.354 (30962) |
-| [`7HC.tas`](7HC.tas) | 7A Heart + Cassette | 7:45.341 (27373) |
-| [`7SHC.tas`](7SHC.tas) | 7A Full Clear | 9:48.948 (34644) |
+| [`7S.tas`](7S.tas) | 7A All Berries | 8:46.252 (30956) |
+| [`7HC.tas`](7HC.tas) | 7A Heart + Cassette | 7:45.307 (27371) |
+| [`7SHC.tas`](7SHC.tas) | 7A Full Clear | 9:48.642 (34626) |
 | [`7SHCG.tas`](202/7SHCG.tas) | 7A Full Clear, for 202 Berries | 9:09.525 (32325) |
 | [`8S.tas`](8S.tas) | 8A All Berries | 2:47.042 (9826) |
-| [`8AC.tas`](8AC.tas) | 8A Cassette Only | 2:29.583 (8799) |
+| [`8AC.tas`](8AC.tas) | 8A Cassette Only | 2:26.931 (8643) |
 | [`8SCG.tas`](202/8SCG.tas) | 8A All Berries + Cassette, for 202 Berries | 2:55.372 (10316) |
 | [`9S.tas`](9S.tas) | 9 Moon Berry | 8:52.508 (31324) |
 

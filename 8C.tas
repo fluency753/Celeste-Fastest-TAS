@@ -86,31 +86,50 @@ console rmx2 9
   15,R,Z
    4,R
    2,G
+   1
+   1,L
+   1
    1,R,J,G
    1,R,K,G
    1,R,J,G
    1,R,K,G
-   6,R
-   1,R,J
-   1,J
-   1,R,J
+   5,R
+   1
    1,R
    1,D
+   1,R
    1,R,J
-   5,R
-   2,R,J
-   6,R,U,Z
+   7,R
+   4,Z
+   1,R,U
+   2
    1,L,J,G
-  34,R,J
-  20,R,Z
-  18,R,U,X
-  23,R
-  12,R,D
-  34,R
-   7,U,Z
-  31,R
-   9,U,X
-  46,R,D
+  11,R,J
+   6,R
+   6,R,J
+   1,R
+   4,X
+   1,R,U
+  10
+   2,R
+   3
+  10,R
+   1
+   4,Z
+   1,R
+  13
+  11,R
+   1
+   1,R
+   1,L
+   3,R,D
+   1,L,D
+  17,R,D
+  28,R
+  13,U,Z
+  25,R
+  15,U,X
+  40,R,D
    3,L,D
   14,R,D
    1,R,J
@@ -181,4 +200,4 @@ console rmx2 9
    4,X
 #8CG
  135,U
-ChapterTime: 0:21.709(1277)
+ChapterTime: 0:21.658(1274)
