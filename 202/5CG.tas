@@ -1,0 +1,31 @@
+console rmx2 5
+   1
+
+#Start
+  61
+
+#Spinner Cycle
+   0
+
+#lvl_00
+# +9f
+   4,R,J
+   3,J
+   1,R
+   1
+  14,R,D,X
+  26,R,J
+  14,R,U,Z
+   1,L,J,G
+   2,R,J
+   3,R
+   1
+   1,R
+Read,../5C,5CG1,5CG2
+
+#lvl_02 (1)
+   1,S
+   1,U,J
+   1,O
+  31
+FileTime: 0:15.963(939)
