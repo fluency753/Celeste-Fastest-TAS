@@ -54,10 +54,10 @@ Times are from the in-game verification on 2026-12-30. Chapters that got faster 
 | [`0 - All C Sides.tas`](0%20-%20All%20C%20Sides.tas) | All C Sides | 3:02.087 (10711) |
 | [`0 - All Cassettes.tas`](0%20-%20All%20Cassettes.tas) | All Cassettes | 25:16.604 (89212) |
 | [`0 - All Hearts.tas`](0%20-%20All%20Hearts.tas) | All Hearts | 38:04.035 (134355) |
-| [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.386 (125258) |
+| [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.335 (125255) |
 | [`0 - All Chapters.tas`](0%20-%20All%20Chapters.tas) | All Chapters | 51:14.841 (180873) |
-| [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.399 (241847) |
-| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:23.281 (400193) |
+| [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.382 (241846) |
+| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:23.264 (400192) |
 | [`0 - Bny%.tas`](0%20-%20Bny%25.tas) | Bny% | 24:55.966 (87998) |
 
 ## Collectibles, golden berries and others
@@ -94,8 +94,8 @@ Times are from the in-game verification on 2026-12-30. Chapters that got faster 
 | [`6HC.tas`](6HC.tas) | 6A Heart + Cassette | 5:06.544 (18032) |
 | [`7S.tas`](7S.tas) | 7A All Berries | 8:46.201 (30953) |
 | [`7HC.tas`](7HC.tas) | 7A Heart + Cassette | 7:45.307 (27371) |
-| [`7SHC.tas`](7SHC.tas) | 7A Full Clear | 9:48.625 (34625) |
-| [`7SHCG.tas`](202/7SHCG.tas) | 7A Full Clear, for 202 Berries | 9:09.287 (32311) |
+| [`7SHC.tas`](7SHC.tas) | 7A Full Clear | 9:48.608 (34624) |
+| [`7SHCG.tas`](202/7SHCG.tas) | 7A Full Clear, for 202 Berries | 9:09.270 (32310) |
 | [`8S.tas`](8S.tas) | 8A All Berries | 2:47.042 (9826) |
 | [`8AC.tas`](8AC.tas) | 8A Cassette Only | 2:26.931 (8643) |
 | [`8SCG.tas`](202/8SCG.tas) | 8A All Berries + Cassette, for 202 Berries | 2:52.720 (10160) |
