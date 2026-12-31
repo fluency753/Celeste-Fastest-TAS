@@ -5,13 +5,38 @@ console load 4
   69
 
 #lvl_a-00
-Read,4A,lvl_a-00,4HC
+Read,4A,lvl_a-00,lvl_a-07
+
+#lvl_a-07
+   6,R
+  13,R,U,Z
+  33,R,U,C
+  12,J,G
+  12,K,G
+  10,J,G
+   1,K
+   5,J,G
+  12,L,J
+  18,L,X
+  11,R
+   4,R,D
+   2,R
+  19,R,D
+  15,R,D,X
+  12,L,D,C
+   1,R,J
+   2,R
+  11,R,U,Z
+   2,R,J,G
+   1,J
+#4HC
 
 #lvl_a-07 (1)
-   1,R
-  12,R,D,J
-   2,R,K,G
-   4,R
+   4,R,D
+   7,R,D,J
+   3,J
+   3,R,K,G
+   2
   12,R,J,G
    6,R,U,X
   43
@@ -263,4 +288,4 @@ Read,4SH0,lvl_b-05 (1),lvl_b-08b
 
 #lvl_b-08b
 Read,4A,lvl_b-08b
-FileTime: 2:12.991(7823)
+FileTime: 2:12.923(7819)
