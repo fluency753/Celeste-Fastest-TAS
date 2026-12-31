@@ -391,8 +391,7 @@ console load 4
    2,R,J
    7,R
    2,R,J
-   2,R,K,G
-   4,R
+   5,R,K,G
   10,R,D,X
   40
 
@@ -1922,16 +1921,18 @@ SaveAndQuitReenter
    5,R,U,C
    7,R,Z
   16,R,J
-   6,R,J
-  26,R,D,X
-   1,R
+   3,R,J
+   3,R
+  21,R,D,X
+   1,D,X
+   4,R,D,X
   10,R,U,Z
-   2,L
-   2,J,G
+   1,L
+   3,J,G
    4
    3,R
    2,R,D,J
-  15,U,X
+  14,U,X
   15,U,C
    4,L
   15,U,X
@@ -2016,4 +2017,4 @@ SaveAndQuitReenter
    1,S
    1,D,J
   18
-FileTime: 3:23.864(11992)
+FileTime: 3:23.813(11989)
