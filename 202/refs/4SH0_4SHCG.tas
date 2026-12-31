@@ -1827,18 +1827,15 @@ SaveAndQuitReenter
    5,R,U,C
    7,R,Z
   16,R,J
-   4,R
-  15,R,D,X
-   4,D
-   6,R,D
-   2,D
-   1,R,D
-  12,R,U,Z
-   1,L
+   6,R,J
+  26,R,D,X
+   1,R
+  10,R,U,Z
+   2,L
    2,J,G
    4
    3,R
-   3,R,D,J
+   2,R,D,J
   15,U,X
   15,U,C
    4,L
