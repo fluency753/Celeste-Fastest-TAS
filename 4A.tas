@@ -860,19 +860,15 @@ console load 4
   15,R,D,X
    5,R,U,C
    7,R,Z
-  16,R,J
-   4,R
-  15,R,D,X
-   4,D
-   6,R,D
-   2,D
-   1,R,D
-  12,R,U,Z
-   1,L
+  22,R,J
+  26,R,D,X
+   1,R
+  10,R,U,Z
+   2,L
    2,J,G
    4
    3,R
-   3,R,D,J
+   2,R,D,J
   15,U,X
   15,U,C
    4,L
@@ -959,4 +955,4 @@ console load 4
    1,D,J
   18
 
-ChapterTime: 1:46.284(6252)
+ChapterTime: 1:46.267(6251)
