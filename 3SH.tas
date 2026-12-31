@@ -2520,30 +2520,39 @@ SaveAndQuitReenter
    3
   15,R,D,J,Z
   12,R,U,K,V
-   3,R,J,G
-   7,R,D,X
+   2,R,J,G
    1,R,J
    6,R
    1,R,J
-   6
-   4,L,D,J
-   2,R,K,G
-  24,R,J,G
-   1,R
-   2,R,J
-  10,R
-  18,R,Z
-   5,R,J,G
-   2,R,K,G
    7,R
-   3,J
-  17,R
-  52,R,X
+   7,L
+   1,L,D,J
+   2,R,J
+   2,L,J
+   3,R,K,G
+   3,R,J,G
+  18,R,J
+   1,J
+   2,R,J
+  14,R
+  20,R,Z
+   1,R,J,G
+   1,R,K,G
+   7,R
+   1,J
+   1,R
+   1,R,J
+   1
+  15,R
+  15,R,X
+  18,R
+   4,R,D
+  15,R
   21,R,D,C
-   5,Z
-  11,R,J
-   2,R
-   5,R,K,G
+   4,Z
+  15,R,J
+   3,R
+   1,R,K,G
    1,R
    1
    5,R
@@ -2701,4 +2710,4 @@ SaveAndQuitReenter
    1,S
    1,D,J
   18
-FileTime: 4:44.563(16739)
+FileTime: 4:44.546(16738)
