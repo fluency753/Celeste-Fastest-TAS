@@ -14,7 +14,7 @@ Every file has been verified in the real game.
 | File | Time |
 | --- | --- |
 | [`1A.tas`](1A.tas) | 0:49.079 (2887) |
-| [`1B.tas`](1B.tas) | 1:04.430 (3790) |
+| [`1B.tas`](1B.tas) | 1:04.413 (3789) |
 | [`1C.tas`](1C.tas) | 0:15.096 (888) |
 | [`2A.tas`](2A.tas) | 1:28.145 (5185) |
 | [`2B.tas`](2B.tas) | 1:15.497 (4441) |

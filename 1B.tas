@@ -204,30 +204,35 @@ console hard 1
 #lvl_05
    2,R
    3,R,J,G
-   8,R,J
-   6,R
-   1,L
-   6,R,J,G
+   6,R,J
+   7,R
+   1,R,G
+   5,R,J,G
    7,R
    1,G
-   1,U,G
    1,R,J,G
    1,R,K,G
    1,R,J,G
-   6,R
+   1,G
+   1,R,K,G
+   2,R
+   1,R,K
+   3,R
+   1,R,K
+   1,K
+   1,R,J
+   1,K
+   6,R,K
+   2,R
+   1,J,G
+   4,R
    1
-   1,J
-   8,R,K
-   2,R,J
-   1,K,G
-   5,R
    1,L
-  16,D
-   2,R,D
+   3
+  14,D
+   7,R,D
    1,D
-   6,R,D
-   1
-   1,R,D
+   2,R,D
   38,R,Z
    1,G
    4,J,G
@@ -713,4 +718,4 @@ EndRepeat
 #1BG2
   89,L
   46,L,D
-ChapterTime: 1:04.430(3790)
+ChapterTime: 1:04.413(3789)
