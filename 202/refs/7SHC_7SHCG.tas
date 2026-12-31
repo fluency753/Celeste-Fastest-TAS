@@ -543,14 +543,15 @@ Read,7S_7SHCG,lvl_c-09,lvl_d-02
 Read,7HC_7SHCG,lvl_d-05 (0),lvl_d-05 (1)
 
 #lvl_d-05 (1)
-   4,L
-   8,L,J
+   1,L
+   1,L,J
+   1,L
+   9,L,J
   14,U,X
-   6,L,J
+   5,L,J
   10,R,X
-   5,R,J
-  14,U,X
-   1,J
+   5,J
+  15,U,X
   14,U,C
   40
 
