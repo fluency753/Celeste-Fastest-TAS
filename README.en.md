@@ -57,7 +57,7 @@ Times are from the in-game verification on 2026-12-31. Chapters that got faster 
 | [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.216 (125248) |
 | [`0 - All Chapters.tas`](0%20-%20All%20Chapters.tas) | All Chapters | 51:14.654 (180862) |
 | [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.229 (241837) |
-| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:23.043 (400179) |
+| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:23.026 (400178) |
 | [`0 - Bny%.tas`](0%20-%20Bny%25.tas) | Bny% | 24:55.881 (87993) |
 
 ## Collectibles, golden berries and others
