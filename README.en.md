@@ -80,7 +80,7 @@ Times are from the in-game verification on 2027-01-01. Chapters that got faster 
 | [`3HC.tas`](3HC.tas) | 3A Heart + Cassette | 3:41.867 (13051) |
 | [`3SHC.tas`](3SHC.tas) | 3A Full Clear | 4:55.647 (17391) |
 | [`3SHCG.tas`](202/3SHCG.tas) | 3A Full Clear, for 202 Berries | 4:51.448 (17144) |
-| [`4SH0.tas`](4SH0.tas) | 4A Berries + Heart, visit 1 | 3:23.796 (11988) |
+| [`4SH0.tas`](4SH0.tas) | 4A Berries + Heart, visit 1 | 3:23.779 (11987) |
 | [`4SH1.tas`](4SH1.tas) | 4A Berries, visit 2 | 0:09.180 (540) |
 | [`4HC.tas`](4HC.tas) | 4A Heart + Cassette | 2:12.923 (7819) |
 | [`4SHC.tas`](4SHC.tas) | 4A Full Clear, visit 1 | 3:35.441 (12673) |
