@@ -128,7 +128,7 @@ Times are from the in-game verification on 2027-01-01. Chapters that got faster 
 | [`8AG.tas`](202/8AG.tas) | 8A Golden | 2:07.058 (7474) |
 | [`8BG.tas`](202/8BG.tas) | 8B Golden | 1:57.691 (6923) |
 | [`8CG.tas`](202/8CG.tas) | 8C Golden | 0:23.375 (1375) |
-| [`9G.tas`](202/9G.tas) | 9 Golden | 1:30.831 (5343) |
+| [`9G.tas`](202/9G.tas) | 9 Golden | 1:30.780 (5340) |
 
 ### Others
 
