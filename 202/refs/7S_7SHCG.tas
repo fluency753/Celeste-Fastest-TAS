@@ -3193,26 +3193,15 @@ EndStunPause
   15,R,U,X
    1,K,G
    5
-   1,L
-   1,L,J
-   3
-   5,L,Z
-   1,R,J
-   1,R,K,G
-   7,R
-   1,R,J
-   1,R
-  11,R,J
-   7,R
-
-#CP-21
-   3,R,J
-   2,J
-  10,U,Z
-  12,R,J
-   2,J
-   8,U,C
-  26,R,J
+   2,L,J
+   2
+   4,L,Z
+   3,R,K
+   3,R
+  22,R,J
+  15,R,U,X
+  12,U,C
+  37,R,J
   11,U,X
    8,R,J
    4,R

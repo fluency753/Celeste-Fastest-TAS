@@ -54,10 +54,10 @@ Times are from the in-game verification on 2027-01-01. Chapters that got faster 
 | [`0 - All C Sides.tas`](0%20-%20All%20C%20Sides.tas) | All C Sides | 3:02.087 (10711) |
 | [`0 - All Cassettes.tas`](0%20-%20All%20Cassettes.tas) | All Cassettes | 25:16.417 (89201) |
 | [`0 - All Hearts.tas`](0%20-%20All%20Hearts.tas) | All Hearts | 38:03.848 (134344) |
-| [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.165 (125245) |
+| [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.114 (125242) |
 | [`0 - All Chapters.tas`](0%20-%20All%20Chapters.tas) | All Chapters | 51:14.552 (180856) |
-| [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.093 (241829) |
-| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:22.788 (400164) |
+| [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:31.025 (241825) |
+| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:22.669 (400157) |
 | [`0 - Bny%.tas`](0%20-%20Bny%25.tas) | Bny% | 24:55.796 (87988) |
 
 ## Collectibles, golden berries and others
@@ -83,7 +83,7 @@ Times are from the in-game verification on 2027-01-01. Chapters that got faster 
 | [`4SH0.tas`](4SH0.tas) | 4A Berries + Heart, visit 1 | 3:23.779 (11987) |
 | [`4SH1.tas`](4SH1.tas) | 4A Berries, visit 2 | 0:09.180 (540) |
 | [`4HC.tas`](4HC.tas) | 4A Heart + Cassette | 2:12.923 (7819) |
-| [`4SHC.tas`](4SHC.tas) | 4A Full Clear, visit 1 | 3:35.441 (12673) |
+| [`4SHC.tas`](4SHC.tas) | 4A Full Clear, visit 1 | 3:35.424 (12672) |
 | [`4SHCG.tas`](202/4SHCG.tas) | 4A Full Clear, visit 1, for 202 Berries | 3:16.656 (11568) |
 | [`5S.tas`](5S.tas) | 5A All Berries | 6:24.931 (22643) |
 | [`5AC.tas`](5AC.tas) | 5A Cassette Only | 1:01.795 (3635) |
@@ -95,7 +95,7 @@ Times are from the in-game verification on 2027-01-01. Chapters that got faster 
 | [`7S.tas`](7S.tas) | 7A All Berries | 8:46.133 (30949) |
 | [`7HC.tas`](7HC.tas) | 7A Heart + Cassette | 7:45.290 (27370) |
 | [`7SHC.tas`](7SHC.tas) | 7A Full Clear | 9:48.489 (34617) |
-| [`7SHCG.tas`](202/7SHCG.tas) | 7A Full Clear, for 202 Berries | 9:09.202 (32306) |
+| [`7SHCG.tas`](202/7SHCG.tas) | 7A Full Clear, for 202 Berries | 9:09.151 (32303) |
 | [`8S.tas`](8S.tas) | 8A All Berries | 2:47.042 (9826) |
 | [`8AC.tas`](8AC.tas) | 8A Cassette Only | 2:26.931 (8643) |
 | [`8SCG.tas`](202/8SCG.tas) | 8A All Berries + Cassette, for 202 Berries | 2:52.720 (10160) |
