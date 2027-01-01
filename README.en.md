@@ -114,7 +114,7 @@ Times are from the in-game verification on 2027-01-01. Chapters that got faster 
 | [`3AG.tas`](202/3AG.tas) | 3A Golden | 3:16.061 (11533) |
 | [`3BG.tas`](202/3BG.tas) | 3B Golden | 1:27.414 (5142) |
 | [`3CG.tas`](202/3CG.tas) | 3C Golden | 0:15.759 (927) |
-| [`4AG.tas`](202/4AG.tas) | 4A Golden | 2:03.216 (7248) |
+| [`4AG.tas`](202/4AG.tas) | 4A Golden | 2:03.199 (7247) |
 | [`4BG.tas`](202/4BG.tas) | 4B Golden | 1:59.629 (7037) |
 | [`4CG.tas`](202/4CG.tas) | 4C Golden | 0:24.565 (1445) |
 | [`5AG.tas`](202/5AG.tas) | 5A Golden | 3:35.526 (12678) |
