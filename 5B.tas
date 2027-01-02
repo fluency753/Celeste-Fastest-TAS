@@ -16,13 +16,18 @@ console hard 5
    1,R,J
   14,R,D,X
    1,R,J
-  14,R,D,X
-  40
+  10,R,D,X
+   1,J
+   1,R,D,X
+   1,R,J
+  42,R,D,X
 
 #lvl_a-00
-   6,R,J
+   3,R
+   2,R,J
    2,R,K,G
-   9,R
+  10,R,D,X
+   1,J
   18,R,C
   22,U,X
   11,R,D
@@ -886,5 +891,5 @@ SaveAndQuitReenter
   14,R,U,X
 #5BG2
  135,R,D
-ChapterTime: 1:38.736(5808)
-FileTime: 1:42.578(6034)
+ChapterTime: 1:38.719(5807)
+FileTime: 1:42.561(6033)
