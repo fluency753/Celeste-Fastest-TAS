@@ -57,9 +57,21 @@ Read,../1SH0,lvl_4,lvl_9z
   40
 
 #lvl_8b (0)
-Read,../1A,lvl_8b,1SH0G
+#lvl_8b
+   1,R,K
+  15,R,D,X
+   1,R,J
+  15,R,D,X
+   3,R
+   1,R,J
+   4,R
+  15,R,D,X
+   2,L
+   1,L,J
+  15,U,G
+#1SH0G
 
 #lvl_8b (1)
 Read,../1SH0,1SH0G
 
-FileTime: 1:48.154(6362)
+FileTime: 1:48.137(6361)
