@@ -37,23 +37,24 @@ console hard 7
   12,R
    5,R,D,X
    1,R,J
-   6,R
-   1,R,J
-   4,R,K
-  10,R,J,G
    3,R
-  20,R,Z
-  31,R,C
+   1,R,J
+   3,R
+   1,R,J
+   3,R
+  13,R,J,G
+  19,R,Z
+  30,R,X
 #7BG1
-  10,R
+  13,R
   14,R,Z
    1,R,J,G
-   2,K,G
+   1,K,G
   11,R,K
    9,U,X
    8,R,J
    2,R,K,G
-   7,R
+   6,R
    6,R,Z
    1,R,J
    2,R
@@ -1918,4 +1919,4 @@ EndRepeat
   10,R
   15,L
    5,R
-FileTime: 4:39.497(16441)
+FileTime: 4:39.480(16440)
