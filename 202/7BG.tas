@@ -25,7 +25,7 @@ console hard 7
   15,R,C
   16,R
    1,R,D
-Read,../7B,7BG1,lvl_e-00
+Read,refs/7B_7BG,7BG1,lvl_e-00
 
 #lvl_e-00
   78
@@ -34,7 +34,7 @@ Read,../7B,7BG1,lvl_e-00
   16,D
 #end_cycle_e-01
 
-Read,../7B,end_cycle_e-01,lvl_e-01
+Read,refs/7B_7BG,end_cycle_e-01,lvl_e-01
 #lvl_e-01
    1,R
    1,R,J,G
@@ -138,7 +138,7 @@ EndStunPause
   40
 
 #lvl_e-02
-Read,../7B,lvl_e-02,Spinner_e-03
+Read,refs/7B_7BG,lvl_e-02,Spinner_e-03
 
 #lvl_e-03
 
@@ -146,7 +146,7 @@ Read,../7B,lvl_e-02,Spinner_e-03
    2
 #------------
 
-Read,../7B,end_cycle_e-03,Spinner_CP-09
+Read,refs/7B_7BG,end_cycle_e-03,Spinner_CP-09
 
 #lvl_g-01
 #CP-10
@@ -154,7 +154,7 @@ Read,../7B,end_cycle_e-03,Spinner_CP-09
 #Spinner_CP-09
    2,D
 #end_cycle_CP-09
-Read,../7B,end_cycle_CP-09,CP-09
+Read,refs/7B_7BG,end_cycle_CP-09,CP-09
 
 #CP-09
    4,L,J
@@ -175,7 +175,7 @@ StunPause
    2,L
 EndStunPause
 
-Read,../7B,7BG2,7BG3
+Read,refs/7B_7BG,7BG2,7BG3
 
 #lvl_g-03
    1,S
