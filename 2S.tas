@@ -547,28 +547,29 @@ console load 2
 
 #lvl_6
    1,L,J,G
-   1,J
-   6,L,J
-   2,J
-   1,L,J
-  12,L,U,X
+   1,L
+   1,J,G
+   5,L,J
+   2,L
+   1,X
+  11,L,U,X
    1,R
-   2,J,G
+   4,J,G
+   2
+   5,L
+   1,L,J
+   4,L,Z
+   7,L,J
+   4,L
+   1,L,J
+  10,L,D,Z
+   1,L,J
+   2,L
+   1,L,J
+  10,L
    3
    2,L
-   3,L,J
-   1,L
-   5,R,Z
-   1,L,J
-   6,L
-   1,L,J
-   3,L,K,G
-  11,L,J,G
-   1,L
-  15,L,D,X
-   5,D
-   1
-   1,D
+   4,D
    1
    3,J,G
    1,K
@@ -1073,17 +1074,18 @@ console load 2
    4,R,K
    1,R,J
   15,R,D,X
-   7,R,J
-   5,R,D,X
-   2,R,K,G
-  10,R
+   2,R
+   1,R,J
+   9,R,U,X
+   8,R,J,G
   40
 
 #lvl_13
-   2,R
-   1,R,J
-  12,R,U,X
-   8,R,J,G
+   5,R,J
+   5,R
+   5,R,J
+   1,R,K
+  10,R,D,X
    1,S
    1,D,J
   18
@@ -1246,4 +1248,4 @@ console load 2
    1,S
    1,D,J
   18
-ChapterTime: 2:23.565(8445)
+ChapterTime: 2:23.531(8443)
