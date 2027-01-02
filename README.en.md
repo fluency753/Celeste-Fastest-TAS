@@ -27,7 +27,7 @@ Every file has been verified in the real game.
 | [`4C.tas`](4C.tas) | 0:24.905 (1465) |
 | [`5A.tas`](5A.tas) | 3:07.085 (11005) |
 | [`5B.tas`](5B.tas) | 1:42.578 (6034) |
-| [`5C.tas`](5C.tas) | 0:16.286 (958) |
+| [`5C.tas`](5C.tas) | 0:16.269 (957) |
 | [`6A.tas`](6A.tas) | 4:29.042 (15826) |
 | [`6B.tas`](6B.tas) | 3:12.882 (11346) |
 | [`6C.tas`](6C.tas) | 0:21.607 (1271) |
