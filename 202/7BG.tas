@@ -31,7 +31,7 @@ Read,refs/7B_7BG,7BG1,lvl_e-00
   78
 
 #Spinner_e-01
-  16,D
+   4,D
 #end_cycle_e-01
 
 Read,refs/7B_7BG,end_cycle_e-01,lvl_e-01
@@ -146,7 +146,42 @@ Read,refs/7B_7BG,lvl_e-02,Spinner_e-03
    2
 #------------
 
-Read,refs/7B_7BG,end_cycle_e-03,Spinner_CP-09
+#end_cycle_e-03
+  16,L,U,X
+  16,L,V
+  52,R
+  18,R,X
+  15,R,C
+   8,R
+   4
+   1,R
+   1,L,K
+  25,R,D,X
+  12,R,Z
+  52,L
+   3,X
+  14,U
+   4,Z
+  13,U
+  53,J
+   4,L
+   1,J
+   3,L
+   5,L,U,X
+StunPause
+SkipInput,1
+   3
+   6,L,U,X
+   2
+SkipInput,3,1
+  13,L,U,Z
+   2
+EndStunPause
+   2,L,U,Z
+   9,L
+ 302
+
+Read,refs/7B_7BG,lvl_f-00,Spinner_CP-09
 
 #lvl_g-01
 #CP-10
@@ -182,4 +217,4 @@ Read,refs/7B_7BG,7BG2,7BG3
    1,U,J
    1,O
   31
-FileTime: 4:42.744(16632)
+FileTime: 4:42.540(16620)

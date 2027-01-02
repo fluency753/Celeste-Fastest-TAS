@@ -57,7 +57,7 @@ Times are from the in-game verification on 2027-01-02. Chapters that got faster 
 | [`0 - All Red Berries.tas`](0%20-%20All%20Red%20Berries.tas) | All Red Berries | 35:29.046 (125238) |
 | [`0 - All Chapters.tas`](0%20-%20All%20Chapters.tas) | All Chapters | 51:14.484 (180852) |
 | [`0 - 100%.tas`](0%20-%20100%25.tas) | 100% | 1:08:30.906 (241818) |
-| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:22.499 (400147) |
+| [`0 - 202 Berries.tas`](0%20-%20202%20Berries.tas) | 202 Berries | 1:53:22.295 (400135) |
 | [`0 - Bny%.tas`](0%20-%20Bny%25.tas) | Bny% | 24:55.779 (87987) |
 
 ## Collectibles, golden berries and others
@@ -124,7 +124,7 @@ Times are from the in-game verification on 2027-01-02. Chapters that got faster 
 | [`6BG.tas`](202/6BG.tas) | 6B Golden | 3:11.420 (11260) |
 | [`6CG.tas`](202/6CG.tas) | 6C Golden | 0:21.454 (1262) |
 | [`7AG.tas`](202/7AG.tas) | 7A Golden | 7:09.267 (25251) |
-| [`7BG.tas`](202/7BG.tas) | 7B Golden | 4:42.744 (16632) |
+| [`7BG.tas`](202/7BG.tas) | 7B Golden | 4:42.540 (16620) |
 | [`8AG.tas`](202/8AG.tas) | 8A Golden | 2:07.058 (7474) |
 | [`8BG.tas`](202/8BG.tas) | 8B Golden | 1:57.691 (6923) |
 | [`8CG.tas`](202/8CG.tas) | 8C Golden | 0:23.375 (1375) |
