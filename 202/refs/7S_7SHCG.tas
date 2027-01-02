@@ -3201,15 +3201,15 @@ EndStunPause
   22,R,J
   15,R,U,X
   12,U,C
-  37,R,J
+   7,R,J
+   1,J
+  29,R,J
   11,U,X
-   8,R,J
-   4,R
+  10,R,J
+   2,R
    1,J,G
-   4,R,J
-   1,R
-   1
-   1,R
+   3,R,J
+   3,R
    2,L
    1
    1,L
@@ -3218,23 +3218,22 @@ EndStunPause
    7,R,D
    1,D
    4,R,D
-   2,R
-   2,L
-   1,L,D
-   5,L
-   6,L,V
+   1,R
+   1,R,D
+   8,L
+   4,L,Z
    1,R,J
    1,R,K,G
    7,R
-   4,R,J
+   5,R,J
    7,R
-  10,R,J
+  13,R,J
   15,U,X
-  15,U,C
-   1,L,K,G
-   5,R,K
-   6
-   1,L
+  16,U,C
+   1,L,J,G
+   1,R,J
+   4,R
+   3
   13,U,X
    2,R,J
 
